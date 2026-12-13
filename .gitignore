@@ -1,0 +1,15 @@
+.venv*/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+catboost_info/
+data/
+*.csv
+*.csv.gz
+submission*.txt
+dataset_*.txt
+*.cbm
